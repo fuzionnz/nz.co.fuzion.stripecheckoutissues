@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<extension key="nz.co.fuzion.stripecheckoutissues" type="module">
+  <file>stripecheckoutissues</file>
+  <name>Stripe Checkout Issues Tracker</name>
+  <description>Exposes a database view of Stripe Checkout payment issues for SearchKit</description>
+  <license>AGPL-3.0</license>
+  <maintainer>
+    <author>Fuzion</author>
+    <email>support@fuzion.co.nz</email>
+  </maintainer>
+  <releaseDate>2026-02-02</releaseDate>
+  <version>1.0</version>
+  <compatibility>
+    <ver>5.69</ver>
+  </compatibility>
+  <comments>This extension creates a custom entity for tracking Stripe Checkout payment issues</comments>
+  <classloader>
+    <psr4 prefix="Civi\" path="Civi"/>
+  </classloader>
+  <civix>
+    <namespace>Civi\StripeCheckoutIssues</namespace>
+    <format>23.02.1</format>
+  </civix>
+</extension>

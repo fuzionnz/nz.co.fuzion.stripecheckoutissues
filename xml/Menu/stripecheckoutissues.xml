@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<menu>
+  <item>
+    <path>civicrm/stripe-checkout-issues</path>
+    <title>Stripe Checkout Issues</title>
+    <page_callback>CRM_StripeCheckoutIssues_Page_Report</page_callback>
+    <access_arguments>administer CiviCRM</access_arguments>
+  </item>
+  <item>
+    <path>civicrm/stripefixpayment</path>
+    <title>Fix Stripe Payment</title>
+    <page_callback>CRM_StripeCheckoutIssues_Page_Fix</page_callback>
+    <access_arguments>edit contributions</access_arguments>
+  </item>
+</menu>
